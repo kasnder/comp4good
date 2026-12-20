@@ -2,7 +2,7 @@
   {
     "year": 2026,
     "title": "\"If I Had to Buy Just ONE: Galaxy S26 Ultra\": Auditing AI-Generated Product Recommendations",
-    "authors": "L. Marin, T. Bertaglia, G. Astante, B. Rijsbosch, G. van Dijck, A. Hannák, ..., et al.",
+    "authors": "L. Uberti-Bona Marin, T. Bertaglia, G. Astante, B. Rijsbosch, G. van Dijck, A. Hannák, et al.",
     "venue": "arXiv",
     "type": "preprint",
     "url": "https://doi.org/10.48550/arxiv.2609.18729",
@@ -77,7 +77,7 @@
   {
     "year": 2026,
     "title": "From procedures to peril: Towards risk transparency in information privacy for users",
-    "authors": "N. Ebert, S. Fischer-Hübner, S. Human, A. Kitkowska, K. Kollnig, J. Mitrović, ..., et al.",
+    "authors": "N. Ebert, S. Fischer-Hübner, S. Human, A. Kitkowska, K. Kollnig, J. Mitrović, et al.",
     "venue": "Telecommunications Policy",
     "type": "journal",
     "url": "https://doi.org/10.1016/j.telpol.2026.103195"
@@ -93,7 +93,7 @@
   {
     "year": 2026,
     "title": "Is your AI Model Accurate Enough? The Difficult Choices Behind Rigorous AI Development and the EU AI Act",
-    "authors": "L. Uberti-Bona Marin, B. Rijsbosch, K. Meding, G. Spanakis, G. van Dijck, ..., et al.",
+    "authors": "L. Uberti-Bona Marin, B. Rijsbosch, K. Meding, G. Spanakis, G. van Dijck, et al.",
     "venue": "ACM FAccT",
     "type": "conference",
     "url": "https://doi.org/10.1145/3805689.3806436",
@@ -114,6 +114,19 @@
   },
   {
     "year": 2026,
+    "title": "Mind the Competitiveness Gap: Measuring the AI Act's Extraterritorial Reach",
+    "authors": "K. Szostak, G. van Dijck, K. Kollnig",
+    "venue": "Computer Law & Security Review",
+    "type": "journal",
+    "url": "https://doi.org/10.1016/j.clsr.2026.106357",
+    "projects": [
+      "regtech4ai"
+    ],
+    "highlight": true,
+    "highlightRank": 4
+  },
+  {
+    "year": 2026,
     "title": "Missing the Mark: Adoption of Watermarking for Generative AI Systems in Practice and Implications Under the New EU AI Act",
     "authors": "B. Rijsbosch, G. van Dijck, K. Kollnig",
     "venue": "Policy & Internet",
@@ -128,9 +141,9 @@
   {
     "year": 2026,
     "title": "SoK: Measuring Compliance With Privacy and Data Protection Laws After the GDPR",
-    "authors": "N. Reitinger, N. Apthorpe, K. Kollnig, A. Tamò-Larrieux, M. Xiao, S. Egelman, ..., et al.",
-    "venue": "Northwestern Law & Econ Research Paper, 26-33",
-    "type": "journal",
+    "authors": "N. Reitinger, N. Apthorpe, K. Kollnig, A. Tamò-Larrieux, M. Xiao, S. Egelman, et al.",
+    "venue": "USENIX Security (to appear)",
+    "type": "conference",
     "url": "https://doi.org/10.2139/ssrn.7307500",
     "projects": [
       "regtech4ai"
@@ -138,7 +151,7 @@
   },
   {
     "year": 2026,
-    "title": "Systemic risks of dominant online platforms: a scoping review",
+    "title": "Systemic risks of dominant online platforms: A scoping review",
     "authors": "A. Palmieri, K. Kollnig, A. Tamò-Larrieux",
     "venue": "Computer Law & Security Review",
     "type": "journal",
@@ -152,7 +165,8 @@
     "title": "The App Economy: Making Sense of Platform Power in the Age of AI",
     "authors": "K. Kollnig",
     "venue": "Bristol University Press",
-    "type": "book"
+    "type": "book",
+    "url": "https://doi.org/10.51952/9781529247725"
   },
   {
     "year": 2026,
@@ -171,8 +185,8 @@
     "year": 2026,
     "title": "Understanding Data Collection, Brokerage, and Spam in the Lead Marketing Ecosystem",
     "authors": "Y. Vekaria, N. Demir, K. Kollnig, Z. Shafiq",
-    "venue": "IEEE S&P 2026",
-    "type": "journal",
+    "venue": "IEEE S&P",
+    "type": "conference",
     "url": "https://doi.org/10.1109/sp63933.2026.00162"
   },
   {
@@ -202,7 +216,7 @@
   {
     "year": 2025,
     "title": "Can LLMs Create Legally Relevant Summaries and Analyses of Videos?",
-    "authors": "L. Hoeben-Kuil, G. van Dijck, J. Savelka, J. Gunawan, K. Kollnig, M. Kolacz, ..., et al.",
+    "authors": "L. Hoeben-Kuil, G. van Dijck, J. Savelka, J. Gunawan, K. Kollnig, M. Kolacz, et al.",
     "venue": "JURIX",
     "type": "conference",
     "url": "https://doi.org/10.3233/faia251580"
@@ -223,20 +237,16 @@
     "title": "Every keystroke you make: A tech-law measurement and analysis of event listeners for wiretapping",
     "authors": "S. Munir, N. Demir, Q. Li, K. Kollnig, Z. Shafiq",
     "venue": "arXiv",
-    "type": "preprint"
+    "type": "preprint",
+    "url": "https://doi.org/10.48550/arxiv.2508.19825"
   },
   {
     "year": 2025,
-    "title": "Mind the Competitiveness Gap: Measuring the AI Act's Extraterritorial Reach",
-    "authors": "K. Szostak, G. van Dijck, K. Kollnig",
-    "venue": "Computer Law & Security Review",
+    "title": "Google's Chrome Antitrust Paradox",
+    "authors": "S. Munir, K. Kollnig, A. Shuba, Z. Shafiq",
+    "venue": "Vand. J. Ent. & Tech. L.",
     "type": "journal",
-    "url": "https://doi.org/10.1016/j.clsr.2026.106357",
-    "projects": [
-      "regtech4ai"
-    ],
-    "highlight": true,
-    "highlightRank": 4
+    "url": "https://scholarship.law.vanderbilt.edu/jetlaw/vol27/iss3/3"
   },
   {
     "year": 2025,
@@ -268,16 +278,8 @@
   },
   {
     "year": 2024,
-    "title": "Google's Chrome Antitrust Paradox",
-    "authors": "S. Munir, K. Kollnig, A. Shuba, Z. Shafiq",
-    "venue": "Vand. J. Ent. & Tech. L.",
-    "type": "journal",
-    "url": "https://doi.org/10.48550/arxiv.2406.11856"
-  },
-  {
-    "year": 2024,
     "title": "KOALA hero toolkit: a new approach to inform families of mobile datafication risks",
-    "authors": "G. Wang, J. Zhao, K. Kollnig, A. Zier, B. Duron, Z. Zhang, M. Van Kleek, ..., et al.",
+    "authors": "G. Wang, J. Zhao, K. Kollnig, A. Zier, B. Duron, Z. Zhang, M. Van Kleek, et al.",
     "venue": "ACM CHI",
     "type": "conference",
     "url": "https://doi.org/10.1145/3613904.3642283"
@@ -288,6 +290,7 @@
     "authors": "Y. Chao, M. Xu, A. Tamò-Larrieux, K. Garcia, K. Kollnig",
     "venue": "Solid Symposium 2024",
     "type": "conference",
+    "url": "https://ceur-ws.org/Vol-3947/short12.pdf",
     "projects": [
       "regtech4ai"
     ]
